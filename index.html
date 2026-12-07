@@ -1,0 +1,233 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Reamogetse Chane | Web Developer & Software Developer</title>
+
+    <!-- Custom fonts from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- === HEADER / NAVIGATION === -->
+    <header class="site-header">
+        <a class="logo" href="#top">RJ.Chane<span>.</span></a>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="top">
+
+        <!-- === SECTION 1: INTRODUCTION === -->
+        <section class="hero">
+            <div class="hero-text">
+                <p class="kicker">Pretoria, South Africa</p>
+                <h1>I build web apps and software applications that solve real-world problems.</h1>
+                <p class="lead">
+                    Reamogetse Chane is a passionate web developer and software developer based in Pretoria, South Africa.
+                    With a strong focus on creating innovative solutions, he specializes in building web applications and software that address real-world challenges.
+                </p>
+                <div class="hero-actions">
+                    <a class="btn" href="#projects">See My Work</a>
+                    <a class="btn btn-outline" href="#contact">Get in Touch</a>
+                </div>
+            </div>
+
+            <!-- Decorative code window (pure HTML and CSS) -->
+            <div class="code-window" aria-hidden="true">
+                <div class="code-bar"><i></i><i></i><i></i><span>developer.js</span></div>
+                <pre><code><span class="k">const</span> developer = {
+                <span class="p">name</span>: <span class="s">"Reamogetse Chane"</span>,
+                <span class="p">role</span>: <span class="s">"Web &amp; Software Developer"</span>,
+                <span class="p">stack</span>: [<span class="s">"ASP.NET Core"</span>, <span class="s">"React"</span>, <span class="s">"SQL"</span>],
+                <span class="p">passion</span>: <span class="s">"real-world problems"</span><span class="cursor"></span>
+                };</code></pre>
+            </div>
+        </section>
+
+        <!-- === ABOUT / SKILLS === -->
+        <section id="about" class="about">
+            <p class="eyebrow">01 &mdash; About</p>
+            <h2>About Me</h2>
+            <p class="about-text reveal">
+                I am a Computer Science student who's a dedicated web developer and software developer with a passion for creating innovative solutions.
+                My expertise lies in building web applications and software that address real-world challenges.
+                I thrive on turning ideas into functional, user-friendly products that make a difference.
+            </p>
+
+            <div class="skill-groups">
+                <div class="skill-group reveal">
+                    <h3>Front-end</h3>
+                    <ul class="skills">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>React</li>
+                        <li>UI/UX Design</li>
+                    </ul>
+                </div>
+
+                <div class="skill-group reveal">
+                    <h3>Back-end</h3>
+                    <ul class="skills">
+                        <li>C#</li>
+                        <li>ASP.NET Core MVC</li>
+                        <li>ASP.NET Web API</li>
+                        <li>API Development (RESTFUL API design)</li>
+                        <li>JWT Authentication</li>
+                    </ul>
+                </div>
+
+                <div class="skill-group reveal">
+                    <h3>Data &amp; Cloud</h3>
+                    <ul class="skills">
+                        <li>SQL</li>
+                        <li>SQL Server &amp; Azure SQL Database</li>
+                        <li>Azure Functions</li>
+                        <li>Git and GitHub, Actions CI</li>
+                    </ul>
+                </div>
+
+                <div class="skill-group reveal">
+                    <h3>Mobile</h3>
+                    <ul class="skills">
+                        <li>.NET MAUI</li>
+                        <li>React Native</li>
+                    </ul>
+                </div>
+
+                <div class="skill-group reveal">
+                    <h3>Creative</h3>
+                    <ul class="skills">
+                        <li>Videography</li>
+                        <li>Video Editor</li>
+                        <li>Content Creator</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- === SECTION 2: PROJECTS === -->
+        <section id="projects" class="section">
+            <p class="eyebrow">02 &mdash; Work</p>
+            <h2>My Projects</h2>
+            <div class="dropdown" id="filter">
+                <button type="button" class="dropdown-btn" id="filterBtn" aria-haspopup="listbox" aria-expanded="false">
+                    <span id="filterLabel">All projects</span>
+                    </button>
+                <ul class="dropdown-menu" role="listbox" aria-labelledby="filterBtn" hidden>
+                    <li role="option" data-filter="all" aria-selected="true" tabindex="-1">All projects</li>
+                    <li role="option" data-filter="completed" tabindex="-1">Completed</li>
+                    <li role="option" data-filter="development" tabindex="-1">In development</li>
+                </ul>
+            </div>
+
+            <div class="cards">
+
+                <article class="card reveal" data-category="completed">
+                    <h3>EventEase Booking System</h3>
+                    <p>A web app for booking venues and events, built with ASP.NET Core MVC.</p>
+                    <ul class="tags"><li>ASP.NET Core MVC</li></ul>
+                    <button type="button" class="card-link" data-project="eventease">
+                        View project
+                    </button>
+                </article>
+
+                <article class="card reveal" data-category="development">
+                    <h3>HandyHub</h3>
+                    <p>A marketplace app that connects residents with home service providers, still in development.</p>
+                    <ul class="tags"><li>In development</li></ul>
+                    <button type="button" class="card-link" data-project="handyhub">
+                        View project
+                    </button>
+                </article>
+
+                <article class="card reveal" data-category="completed">
+                    <h3>QuickChat Bot Messaging</h3>
+                    <p>A Cybersecurity Awareness chatbot for educating users about essential pcybersecurity practices, built with C#.</p>
+                    <ul class="tags"><li>C#</li><li>ASP.NET Core</li></ul>
+                    <button type="button" class="card-link" data-project="quickchat">
+                        View project
+                    </button>
+                </article>
+
+                <article class="card reveal" data-category="completed">
+                    <h3>This portfolio</h3>
+                    <p>A single-page site made with HTML and CSS for the Codveda internship.</p>
+                    <ul class="tags"><li>HTML</li><li>CSS</li></ul>
+                    <button type="button" class="card-link" data-project="portfolio">
+                        View project
+                    </button>
+                </article>
+            </div>
+
+            <p class="empty" id="emptyMsg" hidden>No projects found for this category.</p>
+
+        </section>
+
+        <!-- === SECTION 3: CONTACT INFORMATION === -->
+        <section id="contact" class="section">
+            <p class="eyebrow">03 &mdash; Contact</p>
+            <div class="contact-card reveal">
+                <h2>Contact</h2>
+                <p class="contact-lead">Want to work together? Get in touch.</p>
+                <ul class="contact-list">
+                    <li>Email: <a href="mailto:Ramzachaane8@gmail.com">Ramzachaane8@gmail.com</a></li>
+                    <li>GitHub: <a href="https://github.com/Ramza-007">github.com/Ramza-007</a></li>
+                    <li>LinkedIn: <a href="https://www.linkedin.com/in/reamogetse-chane-632712314/">Reamogetse Chane</a></li>
+                </ul>
+                <a class="btn btn-light" href="mailto:Ramzachaane8@gmail.com">Email Me</a>
+            </div>
+
+            <form class="contact-form" id="contactForm" novalidate>
+                <div class="field">
+                    <label for="name">Name</label>
+                    <input id="name" name="name" type="text" autocomplete="name" aria-describedby="nameErr">
+                    <p class="error" id="nameErr" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" autocomplete="email" aria-describedby="emailErr">
+                    <p class="error" id="emailErr" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" aria-describedby="messageErr"></textarea>
+                    <p class="error" id="messageErr" aria-live="polite"></p>
+                </div>
+                <button type="submit" class="btn btn-light">Send Message</button>
+                <p class="form-status" id="formStatus" role="status" hidden></p>
+            </form>
+
+        </section>
+
+    </main>
+
+    <dialog id="modal" aria-labelledby="modalTitle">
+        <h3 id="modalTitle"></h3>
+        <p id="modalBody"></p>
+        <p class="modal-tags" id="modalTags"></p>
+        <button type="button" class="btn" id="modalClose">Close</button>
+    </dialog>
+
+    <!-- === FOOTER === -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Reamogetse Chane. All rights reserved.</p>
+        <a href="#top">Back to top &uarr;</a>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
