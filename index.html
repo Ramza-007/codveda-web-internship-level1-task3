@@ -181,36 +181,39 @@
         <section id="contact" class="section">
             <p class="eyebrow">03 &mdash; Contact</p>
             <div class="contact-card reveal">
-                <h2>Contact</h2>
-                <p class="contact-lead">Want to work together? Get in touch.</p>
-                <ul class="contact-list">
-                    <li>Email: <a href="mailto:Ramzachaane8@gmail.com">Ramzachaane8@gmail.com</a></li>
-                    <li>GitHub: <a href="https://github.com/Ramza-007">github.com/Ramza-007</a></li>
-                    <li>LinkedIn: <a href="https://www.linkedin.com/in/reamogetse-chane-632712314/">Reamogetse Chane</a></li>
-                </ul>
-                <a class="btn btn-light" href="mailto:Ramzachaane8@gmail.com">Email Me</a>
+
+                <div class="contact-info">
+                    <h2>Contact</h2>
+                    <p class="contact-lead">Want to work together? Get in touch.</p>
+                    <ul class="contact-list">
+                        <li>Email: <a href="mailto:Ramzachaane8@gmail.com">Ramzachaane8@gmail.com</a></li>
+                        <li>GitHub: <a href="https://github.com/Ramza-007">github.com/Ramza-007</a></li>
+                        <li>LinkedIn: <a href="https://www.linkedin.com/in/reamogetse-chane-632712314/">Reamogetse Chane</a></li>
+                    </ul>
+                    <a class="btn btn-light" href="mailto:Ramzachaane8@gmail.com">Email Me</a>
+                </div>
+
+                <form class="contact-form" id="contactForm" novalidate>
+                    <div class="field">
+                        <label for="name">Name</label>
+                        <input id="name" name="name" type="text" autocomplete="name" aria-describedby="nameErr">
+                        <p class="error" id="nameErr" aria-live="polite"></p>
+                    </div>
+                    <div class="field">
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" autocomplete="email" aria-describedby="emailErr">
+                        <p class="error" id="emailErr" aria-live="polite"></p>
+                    </div>
+                    <div class="field">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" aria-describedby="messageErr"></textarea>
+                        <p class="error" id="messageErr" aria-live="polite"></p>
+                    </div>
+                    <button type="submit" class="btn btn-light">Send message</button>
+                    <p class="form-status" id="formStatus" role="status" hidden></p>
+                </form>
+
             </div>
-
-            <form class="contact-form" id="contactForm" novalidate>
-                <div class="field">
-                    <label for="name">Name</label>
-                    <input id="name" name="name" type="text" autocomplete="name" aria-describedby="nameErr">
-                    <p class="error" id="nameErr" aria-live="polite"></p>
-                </div>
-                <div class="field">
-                    <label for="email">Email</label>
-                    <input id="email" name="email" type="email" autocomplete="email" aria-describedby="emailErr">
-                    <p class="error" id="emailErr" aria-live="polite"></p>
-                </div>
-                <div class="field">
-                    <label for="message">Message</label>
-                    <textarea id="message" name="message" rows="4" aria-describedby="messageErr"></textarea>
-                    <p class="error" id="messageErr" aria-live="polite"></p>
-                </div>
-                <button type="submit" class="btn btn-light">Send Message</button>
-                <p class="form-status" id="formStatus" role="status" hidden></p>
-            </form>
-
         </section>
 
     </main>

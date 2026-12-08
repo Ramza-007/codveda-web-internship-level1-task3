@@ -128,6 +128,7 @@ fields.forEach(field => {
     field.addEventListener('blur', () => validateField(field));
     // Once it shows an error, re-check as they type so the error clears
     field.addEventListener('input', () => {
+        status.hidden = true;
         if (field.getAttribute('aria-invalid') === 'true') validateField(field);
     });
 });

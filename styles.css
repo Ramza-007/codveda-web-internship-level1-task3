@@ -584,6 +584,215 @@ nav a {
     }
 }
 
+/* 11. Task 3: DROPDOWN, MODAL, FORM */
+
+/* Keep section heading and dropdown on one row */
+.section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+    .section-head h2 {
+        margin: 0;
+    }
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-btn {
+    position: relative;
+    background: var(--surface);
+    color: var(--ink);
+    border: 1px solid var(--ink);
+    border-radius: 4px;
+    padding: 0.55rem 2.4rem 0.55rem 1rem;
+    font: 500 1rem var(--font-body);
+    cursor: pointer;
+}
+
+    /* Little arrow that flips when the menu is open */
+    .dropdown-btn::after {
+        content: "";
+        position: absolute;
+        right: 1rem;
+        top: 50%;
+        width: 7px;
+        height: 7px;
+        border-right: 2px solid var(--ink);
+        border-bottom: 2px solid var(--ink);
+        transform: translateY(-70%) rotate(45deg);
+        transition: transform 0.2s;
+    }
+
+    .dropdown-btn[aria-expanded="true"]::after {
+        transform: translateY(-30%) rotate(-135deg);
+    }
+
+.dropdown-menu {
+    position: absolute;
+    right: 0;
+    z-index: 5;
+    min-width: 100%;
+    margin: 0.3rem 0 0;
+    padding: 0.3rem;
+    list-style: none;
+    background: var(--surface);
+    border: 1px solid var(--ink);
+    border-radius: 4px;
+}
+
+    .dropdown-menu li {
+        padding: 0.45rem 0.8rem;
+        border-radius: 3px;
+        white-space: nowrap;
+        cursor: pointer;
+    }
+
+        .dropdown-menu li:hover,
+        .dropdown-menu li:focus {
+            background: var(--bg);
+            outline: none;
+        }
+
+        .dropdown-menu li[aria-selected="true"] {
+            font-weight: 500;
+        }
+
+/* Hidden cards must really disappear (the card rule sets display:flex) */
+.card[hidden] {
+    display: none;
+}
+
+.empty {
+    color: var(--muted);
+}
+
+/* The "View details" button looks like the old link */
+button.card-link {
+    background: none;
+    border: 0;
+    padding: 0;
+    color: inherit;
+    font: 500 1rem var(--font-body);
+    cursor: pointer;
+}
+
+/* Modal */
+dialog {
+    border: 0;
+    border-radius: 8px;
+    padding: 2rem;
+    max-width: min(32rem, 90vw);
+    background: var(--surface);
+    color: var(--ink);
+}
+
+    dialog[open] {
+        animation: pop 0.25s ease-out;
+    }
+
+    dialog::backdrop {
+        background: rgba(15, 42, 58, 0.6);
+    }
+
+.modal-tags {
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+@keyframes pop {
+    from {
+        opacity: 0;
+        transform: scale(0.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* Contact card: info on the left, form on the right */
+.contact-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+.field {
+    margin-bottom: 1.1rem;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 0.3rem;
+    font-weight: 500;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 0.7rem 0.85rem;
+    font: inherit;
+    color: #fff;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 6px;
+}
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+        outline: 2px solid #fff;
+        outline-offset: 2px;
+    }
+
+.contact-form [aria-invalid="true"] {
+    border-color: #FF9A90;
+    border-width: 2px;
+}
+
+.error {
+    min-height: 1.4em;
+    margin: 0.25rem 0 0;
+    color: #FF9A90;
+    font-size: 0.9rem;
+}
+
+button.btn {
+    font: inherit;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.form-status {
+    margin-top: 1rem;
+    padding: 0.8rem 1rem;
+    border-left: 4px solid #7EE787;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+    .form-status[hidden] {
+        display: none;
+    }
+
+.contact-form input:-webkit-autofill {
+    -webkit-text-fill-color: #fff;
+    box-shadow: 0 0 0 1000px #1B3A4D inset;
+    caret-color: #fff;
+}
+
+@media (max-width: 800px) {
+    .contact-card {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
     * {
         animation: none !important;
