@@ -3,7 +3,7 @@
 // 1. DROPDOWN: FILTER THE PROJECT CARDS
 
 const filter      = document.getElementById("filter");
-const filterbtn   = document.getElementById("filterbtn");
+const filterbtn   = document.getElementById("filterBtn");
 const filterLabel = document.getElementById("filterLabel");
 const menu        = filter.querySelector('.dropdown-menu');
 const options     = [...menu.querySelectorAll('[role="option"]')];
@@ -90,6 +90,10 @@ const modal = document.getElementById('modal');
 document.querySelectorAll('[data-project]').forEach(btn => {
     btn.addEventListener('click', () => {
         const project = projects[btn.dataset.project];
+        if (!project) {
+            console.warn('No project data found for', btn.dataset.project);
+            return;
+        }
         document.getElementById('modalTitle').textContent = project.title;
         document.getElementById('modalBody').textContent = project.body;
         document.getElementById('modalTags').textContent = project.tags;
