@@ -1,28 +1,33 @@
-# Codveda Web Development Internship: Level 1, Task 2
+# Codveda Web Development Internship: Level 1, Task 3
 
-A single-page personal portfolio built with plain HTML and CSS for the Codveda Technologies Web Development Internship.
+An introduction to JavaScript: interactive elements added to my personal portfolio page, built with HTML, CSS and plain JavaScript.
 
 ## About the project
-This portfolio introduces me, Reamogetse Chane, a web and software developer. It shows my skills, my projects and how to contact me. It uses no JavaScript and no frameworks.
+This project builds on my Level 1 portfolio. It adds a project filter dropdown, project detail modals and a contact form with live validation. There are no frameworks or libraries.
 
 ## Task objectives covered
-- **Single-page layout with HTML and CSS:** one `index.html` page styled by `styles.css`.
-- **Sections for introduction, projects and contact:** a hero introduction, an About and Skills section, a Projects section and a Contact section.
-- **Custom fonts, colours and animations:**
-  - Fonts: Bricolage Grotesque, IBM Plex Sans and JetBrains Mono (Google Fonts).
-  - A custom colour palette defined with CSS variables.
-  - Animations: staggered hero entrance, floating code window with a blinking cursor, hover effects on navigation, skills and project cards, and scroll-in fades.
+- **Interactive elements (dropdowns, modals, forms):**
+  - A custom dropdown filters the project cards by status.
+  - A modal dialog shows details for each project.
+  - A contact form collects a name, email and message.
+- **Basic JavaScript functions and event listeners:** the code is split into small functions (`openMenu`, `closeMenu`, `applyFilter`, `validateField`) wired up with `click`, `keydown`, `blur`, `input` and `submit` listeners.
+- **Form validation with JavaScript:**
+  - Name needs at least 2 characters.
+  - Email must match a valid email pattern.
+  - Message needs at least 10 characters.
+  - Errors appear under each field, clear as the user fixes them, and focus moves to the first invalid field on submit.
 
 ## Features
-- Responsive layout that adapts to desktop, tablet and mobile screens
-- Sticky navigation with smooth scrolling to each section
-- Skills grouped by area (front-end, back-end, data and cloud, mobile, creative)
-- Project cards with numbering and tags
-- Respects the "reduce motion" accessibility setting
+- Dropdown filter: All projects, Completed, In development, with an empty-state message
+- Keyboard support in the dropdown (Arrow keys, Enter, Space and Escape)
+- Modal that closes with the Close button, the Escape key or a click on the backdrop
+- Validation messages that are announced to screen readers (`aria-live`)
+- Responsive layout for desktop, tablet and mobile
 
 ## Built with
 - HTML5
-- CSS3 (custom properties, Flexbox, Grid, keyframe animations, media queries)
+- CSS3
+- JavaScript (ES6), with no libraries
 
 ## How to run
 1. Clone or download this repository.
@@ -30,4 +35,10 @@ This portfolio introduces me, Reamogetse Chane, a web and software developer. It
 
 No build step or installation is needed.
 
+> The contact form has no back end. After it passes validation, the page shows a confirmation message and resets the form.
+
 ## Project structure
+├── index.html
+├── styles.css
+├── script.js
+└── README.md
